@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المحامي أحمد إبراهيم السيد</title>
+<meta name="claude:search" content="موقع عربي لمكتب محاماة يقدم خدمات قانونية للأفراد والشركات، بواجهة سلايد شو متحركة في الخلفية. يعرض نبذة عن المحامي والخدمات وعدادات وأسباب الاختيار وآراء عملاء وأسئلة شائعة ونموذج حجز استشارة. تصميم أزرق داكن وذهبي بخطي Zain والمراعي، شبيه بقوالب مواقع المحاماة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Zain:wght@400;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--deep:#0b1b36;--deep2:#132a50;--brass:#c6a15b;--brass2:#e6c88f;--ivory:#f4f1ea;--paper:#fffdf8;--ink:#151c2b;--mute:#5a6478;--line:#e3dccb;--hd:'Zain','Almarai',sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.8 'Almarai',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:var(--hd);line-height:1.15;margin:0;font-weight:800}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--brass);font-weight:700;font-size:15px;margin-bottom:12px}
+.eyebrow::before{content:"";width:26px;height:2px;background:currentColor}
+.h2{font-size:clamp(32px,4.4vw,50px);color:var(--deep)}
+.lead{color:var(--mute);max-width:62ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font-weight:700;font-size:15.5px;border:1.5px solid transparent;cursor:pointer;font-family:inherit;transition:.25s}
+.btn svg{width:18px;height:18px;transform:scaleX(-1)}
+.btn-gold{background:var(--brass);color:var(--deep)}.btn-gold:hover{background:var(--brass2)}
+.btn-line{border-color:rgba(255,255,255,.55);color:#fff}.btn-line:hover{background:#fff;color:var(--deep)}
+.btn-deep{background:var(--deep);color:#fff}.btn-deep:hover{background:var(--deep2)}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+section{padding:clamp(70px,9vw,120px) 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:46px}
+
+/* header */
+.top{background:var(--deep);color:#cdd5e3;font-size:13.5px}
+.top .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:9px 0}
+.top span{display:inline-flex;gap:8px;align-items:center;margin-inline-end:22px}
+.top svg{width:15px;height:15px;color:var(--brass)}
+header.nav{position:sticky;top:0;z-index:50;background:rgba(11,27,54,.96);backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid rgba(198,161,91,.25)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:78px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mk{width:46px;height:46px;border:1.5px solid var(--brass);border-radius:50%;display:grid;place-items:center;color:var(--brass)}
+.logo .mk svg{width:26px;height:26px}
+.logo b{display:block;font-family:var(--hd);font-size:22px;line-height:1.1}
+.logo small{color:var(--brass2);font-size:12.5px}
+.menu{display:flex;gap:28px;font-weight:700;font-size:15px}
+.menu a{position:relative;padding:6px 0;color:#e8ede9}
+.menu a::after{content:"";position:absolute;inset-inline:0;bottom:0;height:2px;background:var(--brass);transform:scaleX(0);transition:.25s}
+.menu a:hover::after{transform:scaleX(1)}
+.burger{display:none;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:none;color:#fff;cursor:pointer}
+.burger svg{width:22px;height:22px}
+@media(max-width:1000px){.menu,.nav .btn{display:none}.burger{display:grid;place-items:center}
+ .menu.open{display:flex;flex-direction:column;position:absolute;top:100%;inset-inline:0;background:var(--deep);padding:14px 20px 22px;gap:4px}
+ .menu.open a{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08)}}
+
+/* hero slideshow */
+.hero{position:relative;min-height:clamp(620px,92vh,900px);color:#fff;overflow:hidden;display:flex;align-items:center;padding:0}
+.slides{position:absolute;inset:0}
+.slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s ease;transform:scale(1.08)}
+.slide.on{opacity:1;animation:kb 8s linear forwards}
+@keyframes kb{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.16) translate(-1.5%,-1%)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(270deg,rgba(6,16,34,.94) 0%,rgba(6,16,34,.78) 45%,rgba(6,16,34,.35) 100%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(circle at 15% 85%,rgba(198,161,91,.22),transparent 45%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:40px;align-items:center;padding:90px 0 130px}
+.hero .eyebrow{color:var(--brass2)}
+.hero h1{font-size:clamp(40px,6.4vw,82px);line-height:1.05;max-width:13ch}
+.hero h1 em{font-style:normal;color:var(--brass2)}
+.hero .txt{font-size:clamp(16px,1.6vw,19px);color:#dde3ee;max-width:54ch;margin:22px 0 34px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.anim>*{animation:up .9s both}
+.anim>*:nth-child(2){animation-delay:.12s}.anim>*:nth-child(3){animation-delay:.24s}.anim>*:nth-child(4){animation-delay:.36s}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.card-h{justify-self:end;width:min(340px,100%);background:rgba(255,255,255,.08);border:1px solid rgba(230,200,143,.35);backdrop-filter:blur(10px);border-radius:22px;padding:26px}
+.card-h h3{font-size:24px;margin-bottom:6px}
+.card-h p{color:#cdd5e3;font-size:14.5px}
+.card-h ul{list-style:none;padding:0;margin:16px 0 20px;display:grid;gap:10px;font-size:15px}
+.card-h li{display:flex;gap:10px;align-items:center}
+.card-h li svg{width:18px;height:18px;color:var(--brass2);flex:none}
+.card-h .btn{width:100%;justify-content:center}
+.hctl{position:absolute;z-index:3;bottom:34px;inset-inline:0}
+.hctl .wrap{display:flex;align-items:center;gap:18px;padding:0}
+.dots{display:flex;gap:10px}
+.dots button{width:44px;height:44px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.dots button span{width:34px;height:4px;border-radius:4px;background:rgba(255,255,255,.3);overflow:hidden;display:block}
+.dots button span i{display:block;height:100%;width:0;background:var(--brass2)}
+.dots button.on span i{animation:bar 7s linear forwards}
+@keyframes bar{to{width:100%}}
+.arr{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:none;color:#fff;cursor:pointer;display:grid;place-items:center}
+.arr:hover{background:var(--brass);border-color:var(--brass);color:var(--deep)}
+.arr svg{width:18px;height:18px}
+.count{font-family:var(--hd);font-size:20px;color:#dde3ee;margin-inline-start:auto}
+.count b{color:var(--brass2);font-size:30px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.card-h{justify-self:start}}
+
+/* ticker */
+.ticker{background:var(--brass);color:var(--deep);overflow:hidden;padding:18px 0;font-family:var(--hd);font-size:clamp(20px,2.4vw,28px);font-weight:800}
+.ticker .row{display:flex;width:max-content;animation:mq 32s linear infinite}
+.ticker span{display:inline-flex;align-items:center;gap:26px;padding-inline-end:26px;white-space:nowrap}
+.ticker svg{width:22px;height:22px}
+@keyframes mq{to{transform:translateX(50%)}}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,80px);align-items:center}
+.pic{position:relative}
+.pic img{width:100%;aspect-ratio:4/4.6;object-fit:cover;border-radius:28px 28px 140px 28px}
+.badge{position:absolute;bottom:28px;inset-inline-start:-18px;background:var(--deep);color:#fff;border-radius:20px;padding:20px 24px;display:flex;gap:14px;align-items:center;box-shadow:0 20px 40px rgba(11,27,54,.3)}
+.badge b{font-family:var(--hd);font-size:52px;color:var(--brass2);line-height:1}
+.badge span{font-size:14px;line-height:1.5}
+.pic .seal{position:absolute;top:24px;inset-inline-end:24px;width:96px;height:96px;border-radius:50%;background:var(--paper);display:grid;place-items:center;animation:spin 18s linear infinite}
+.seal svg{width:96px;height:96px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.bars{display:grid;gap:22px;margin:30px 0}
+.bar label{display:flex;justify-content:space-between;font-weight:700;margin-bottom:8px}
+.bar .t{height:8px;background:var(--line);border-radius:8px;overflow:hidden}
+.bar .t i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--brass),var(--deep));border-radius:8px;transition:width 1.6s cubic-bezier(.2,.7,.2,1)}
+.sign{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.sign .nm{font-family:var(--hd);font-size:24px;color:var(--deep)}
+.sign small{display:block;color:var(--mute);font-size:14px}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr}.badge{inset-inline-start:12px}}
+
+/* services */
+.svc{background:var(--ivory)}
+.tabs{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px}
+.tabs button{min-height:46px;padding:0 24px;border:0;border-radius:999px;background:none;font:700 15.5px 'Almarai',sans-serif;color:var(--mute);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--deep);color:#fff}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
+.s-card{position:relative;background:#fff;border:1px solid var(--line);border-radius:24px;padding:34px 30px;overflow:hidden;transition:.35s;isolation:isolate}
+.s-card::before{content:"";position:absolute;inset:0;background:var(--deep);z-index:-1;transform:translateY(101%);transition:.45s cubic-bezier(.2,.7,.2,1)}
+.s-card:hover{color:#fff;transform:translateY(-6px)}
+.s-card:hover::before{transform:none}
+.s-card:hover p{color:#cdd5e3}
+.s-card .ic{width:64px;height:64px;border-radius:18px;background:var(--ivory);display:grid;place-items:center;color:var(--deep);margin-bottom:22px;transition:.35s}
+.s-card:hover .ic{background:var(--brass);}
+.s-card .ic svg{width:32px;height:32px}
+.s-card h3{font-size:25px;margin-bottom:10px}
+.s-card p{color:var(--mute);font-size:15.5px}
+.s-card .more{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-weight:700;color:var(--brass)}
+.s-card .more svg{width:16px;height:16px;transform:scaleX(-1)}
+.s-card .no{position:absolute;top:18px;inset-inline-end:24px;font-family:var(--hd);font-size:60px;font-weight:900;color:rgba(198,161,91,.18);line-height:1}
+
+/* cta band */
+.band{position:relative;color:#fff;background:var(--deep) url(img/sign.jpg) center/cover;padding:clamp(70px,8vw,110px) 0}
+.band::before{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(11,27,54,.96),rgba(11,27,54,.75))}
+.band .wrap{position:relative;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.band h2{font-size:clamp(32px,4.4vw,52px)}
+.band p{color:#cdd5e3;margin-top:10px}
+.phone{display:flex;gap:14px;align-items:center}
+.phone .c{width:60px;height:60px;border-radius:50%;background:var(--brass);display:grid;place-items:center;color:var(--deep);animation:pulse 2.2s infinite}
+.phone .c svg{width:26px;height:26px}
+.phone b{font-family:var(--hd);font-size:28px;direction:ltr;display:block}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(198,161,91,.6)}100%{box-shadow:0 0 0 22px rgba(198,161,91,0)}}
+
+/* why */
+.why .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr) minmax(0,1fr);gap:34px;align-items:center}
+.why .col{display:grid;gap:40px}
+.f{display:flex;gap:18px}
+.f .ic{flex:none;width:60px;height:60px;border-radius:50%;border:1.5px solid var(--brass);display:grid;place-items:center;color:var(--deep)}
+.f .ic svg{width:28px;height:28px}
+.why .f{padding:16px;margin:-16px;border-radius:20px;cursor:default}
+.why .f.vis{transition:transform .35s cubic-bezier(.2,.7,.2,1),background .35s,box-shadow .35s}
+@media(max-width:900px){.why .f.vis:hover{transform:scale(1.03)!important}}
+.why .f.vis:hover{transform:scale(1.07);background:#fff;box-shadow:0 18px 40px rgba(11,27,54,.12);position:relative;z-index:1}
+.f .ic{transition:.35s}
+.why .f:hover .ic{background:var(--deep);color:var(--brass2);border-color:var(--deep)}
+.f h3{font-size:23px;margin-bottom:6px;color:var(--deep)}
+.f p{color:var(--mute);font-size:15px}
+.why .mid img{width:100%;aspect-ratio:3/3.6;object-fit:cover;border-radius:200px 200px 28px 28px}
+@media(max-width:900px){.why .grid{grid-template-columns:1fr}.why .mid{order:-1;max-width:420px}}
+
+
+/* stats */
+.stats{padding:0 0 clamp(60px,7vw,90px);background:linear-gradient(var(--paper) 50%,var(--ivory) 50%)}
+.stats+.svc{padding-top:0}
+.stats .box{background:var(--brass);border-radius:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));padding:clamp(30px,4vw,48px)}
+.st{text-align:center;padding:12px;color:var(--deep)}
+.st+.st{border-inline-start:1px solid rgba(11,27,54,.2)}
+.st b{display:block;font-family:var(--hd);font-size:clamp(44px,5vw,64px);line-height:1;font-weight:900}
+.st span{font-weight:700;font-size:15px}
+@media(max-width:640px){.st+.st{border:0;border-top:1px solid rgba(11,27,54,.2)}}
+.note{font-size:13px;color:var(--mute);text-align:center;margin-top:14px}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:24px;counter-reset:s}
+.step{position:relative;padding:30px 26px;border-radius:24px;border:1px dashed var(--brass);background:#fff}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-22px;inset-inline-start:26px;width:44px;height:44px;border-radius:50%;background:var(--deep);color:var(--brass2);display:grid;place-items:center;font-family:var(--hd);font-size:22px;font-weight:800}
+.step h3{font-size:23px;color:var(--deep);margin:12px 0 8px}
+.step p{color:var(--mute);font-size:15px}
+.step{cursor:pointer}
+.step.vis{transition:background .4s,border-color .4s,box-shadow .4s,transform .4s}
+.step h3,.step p{transition:transform .4s cubic-bezier(.2,.7,.2,1),color .4s;transform-origin:right center}
+.step::before{transition:.4s}
+.step.vis:hover,.step.vis.on{background:var(--deep);border:1px solid var(--deep);box-shadow:0 22px 44px rgba(11,27,54,.22);transform:translateY(-6px)}
+.step:hover h3,.step.on h3{color:var(--brass2);transform:scale(1.1)}
+.step:hover p,.step.on p{color:#cdd5e3;transform:scale(1.05)}
+.step:hover::before,.step.on::before{background:var(--brass);color:var(--deep)}
+
+/* testimonials */
+.rev{background:var(--ivory)}
+.rev .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:50px;align-items:center}
+.rv-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:20px}
+.rv-track::-webkit-scrollbar{display:none}
+.rv{flex:0 0 100%;scroll-snap-align:start;background:#fff;border-radius:26px;padding:clamp(26px,4vw,44px);border:1px solid var(--line)}
+.stars{color:var(--brass);display:flex;gap:4px;margin-bottom:16px}
+.stars svg{width:20px;height:20px}
+.rv q{display:block;font-size:clamp(18px,1.8vw,22px);line-height:1.8;color:var(--ink);quotes:"«" "»"}
+.who{display:flex;gap:14px;align-items:center;margin-top:24px}
+.who .av{width:52px;height:52px;border-radius:50%;background:var(--deep);color:var(--brass2);display:grid;place-items:center;font-family:var(--hd);font-size:24px;font-weight:800}
+.who b{display:block;font-family:var(--hd);font-size:20px}
+.who small{color:var(--mute)}
+.rv-ctl{display:flex;gap:10px;margin-top:22px}
+.rv-ctl .arr{border-color:var(--deep);color:var(--deep)}
+@media(max-width:860px){.rev .wrap{grid-template-columns:1fr}}
+
+/* faq + contact */
+.fc .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,80px)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 0;font-weight:800;font-size:17px;color:var(--deep)}
+summary::-webkit-details-marker{display:none}
+summary i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--ivory);display:grid;place-items:center;font-style:normal;color:var(--brass);font-size:22px;transition:.3s}
+details[open] summary i{transform:rotate(45deg);background:var(--deep)}
+details p{color:var(--mute);padding-bottom:20px}
+form{background:var(--deep);color:#fff;border-radius:28px;padding:clamp(26px,4vw,44px);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form h3{grid-column:1/-1;font-size:32px}
+form p.s{grid-column:1/-1;color:#b7c2d6;margin-top:-8px}
+form label{display:grid;gap:6px;font-size:14px;color:#cdd5e3}
+form .full{grid-column:1/-1}
+input,select,textarea{font:16px 'Almarai',sans-serif;color:#fff;background:rgba(255,255,255,.06);border:1px solid rgba(230,200,143,.3);border-radius:14px;padding:13px 16px;min-height:50px;width:100%}
+select option{color:#000}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--brass);border-color:transparent}
+form .btn{grid-column:1/-1;justify-content:center}
+.ok{grid-column:1/-1;background:rgba(198,161,91,.18);border:1px solid var(--brass);border-radius:14px;padding:14px;color:var(--brass2);display:none}
+@media(max-width:860px){.fc .wrap{grid-template-columns:1fr}}
+@media(max-width:520px){form{grid-template-columns:1fr}}
+
+/* footer */
+footer{background:#071328;color:#b7c2d6;padding-top:80px;font-size:15px}
+footer .g{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px}
+footer h4{color:#fff;font-size:22px;margin-bottom:18px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+footer a:hover{color:var(--brass2)}
+footer .ci li{display:flex;gap:10px;align-items:flex-start}
+footer .ci svg{width:18px;height:18px;color:var(--brass);flex:none;margin-top:4px}
+footer .copy{border-top:1px solid rgba(255,255,255,.08);margin-top:60px;padding:22px 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13.5px}
+@media(max-width:900px){footer .g{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){footer .g{grid-template-columns:1fr}}
+
+.rv-in{opacity:0;transform:translateY(30px);transition:opacity .9s,transform .9s}
+.rv-in.vis{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.slide.on{opacity:1}.rv-in{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+  <div><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>الأحد – الخميس: 9 ص – 9 م</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>info@ahmed-alsayed-law.com</span></div>
+  <div><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>عنوان المكتب يُضاف هنا</span></div>
+</div></div>
+
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#home">
+    <span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 3v18M7 21h10M5 7h14M12 5l0 0"/><path d="M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/></svg></span>
+    <span><b>أحمد إبراهيم السيد</b><small>محامٍ ومستشار قانوني</small></span>
+  </a>
+  <nav class="menu" id="menu">
+    <a href="#home">الرئيسية</a><a href="#about">من نحن</a><a href="#services">الخدمات</a><a href="#reviews">آراء العملاء</a><a href="#contact">تواصل معنا</a>
+  </nav>
+  <a class="btn btn-gold" href="#contact">احجز استشارة</a>
+  <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+</div></header>
+
+<section class="hero" id="home" aria-roledescription="عرض شرائح">
+  <div class="slides" id="slides"></div>
+  <div class="wrap">
+    <div class="anim" id="hcopy"></div>
+    <aside class="card-h">
+      <h3>استشارة قانونية أولى</h3>
+      <p>جلسة تعريفية لفهم قضيتك وتحديد المسار الأنسب قبل أي التزام.</p>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>سرية تامة لبياناتك</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>رد خلال يوم عمل واحد</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m5 12 5 5 9-10"/></svg>حضوري أو عن بُعد</li>
+      </ul>
+      <a class="btn btn-gold" href="#contact">احجز موعدك الآن</a>
+    </aside>
+  </div>
+  <div class="hctl"><div class="wrap">
+    <button class="arr" id="hprev" aria-label="الشريحة السابقة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg></button>
+    <div class="dots" id="dots"></div>
+    <button class="arr" id="hnext" aria-label="الشريحة التالية"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 6-6 6 6 6"/></svg></button>
+    <div class="count"><b id="hn">01</b> / 05</div>
+  </div></div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="row" id="ticker"></div></div>
+
+<section class="about" id="about"><div class="wrap">
+  <div class="pic rv-in">
+    <img src="img/about.jpg" alt="مكتبة قانونية بمجلدات المراجع">
+    <div class="seal"><svg viewBox="0 0 100 100"><defs><path id="cp" d="M50 50m-36 0a36 36 0 1 1 72 0a36 36 0 1 1-72 0"/></defs><text font-family="Almarai" font-size="10.5" font-weight="700" fill="#0b1b36"><textPath href="#cp">• العدالة • النزاهة • الثقة • الالتزام </textPath></text><path d="M50 38v24M44 62h12M40 44h20M40 44l-4 8a4 4 0 0 0 8 0zM60 44l-4 8a4 4 0 0 0 8 0z" stroke="#c6a15b" stroke-width="2" fill="none" stroke-linecap="round"/></svg></div>
+    <div class="badge"><b data-count="15">0</b><span>عاماً من الخبرة<br>في المحاكم والاستشارات</span></div>
+  </div>
+  <div class="rv-in">
+    <div class="eyebrow">عن المحامي</div>
+    <h2 class="h2">خبرة ونزاهة ونتائج تستحق ثقتك</h2>
+    <p class="lead">المحامي أحمد إبراهيم السيد يقدّم خدمات التقاضي والاستشارات القانونية للأفراد والشركات، بأسلوب يجمع بين الفهم العميق للأنظمة والوضوح الكامل مع العميل في كل مرحلة من مراحل القضية.</p>
+    <div class="bars">
+      <div class="bar"><label>خطة قانونية مخصّصة لكل عميل <span>92%</span></label><div class="t"><i data-w="92"></i></div></div>
+      <div class="bar"><label>تمثيل موثوق أمام الجهات القضائية <span>88%</span></label><div class="t"><i data-w="88"></i></div></div>
+    </div>
+    <div class="sign">
+      <a class="btn btn-deep" href="#services">تعرّف على خدماتنا <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+      <div><span class="nm">أحمد إبراهيم السيد</span><small>المؤسس والمحامي الرئيسي</small></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="stats"><div class="wrap">
+  <div class="box rv-in">
+    <div class="st"><b data-count="15" data-s="+">0</b><span>عاماً من الخبرة</span></div>
+    <div class="st"><b data-count="1200" data-s="+">0</b><span>قضية واستشارة</span></div>
+    <div class="st"><b data-count="96" data-s="%">0</b><span>رضا العملاء</span></div>
+    <div class="st"><b data-count="80" data-s="+">0</b><span>شركة نتعامل معها</span></div>
+  </div>
+  <p class="note">الأرقام والآراء في هذه الصفحة نموذجية، تُستبدل ببيانات المكتب الفعلية.</p>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap">
+  <div class="head rv-in">
+    <div><div class="eyebrow">خدماتنا القانونية</div><h2 class="h2">حلول قانونية للأفراد والشركات</h2></div>
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-tab="ind">للأفراد</button>
+      <button role="tab" aria-selected="false" data-tab="co">للشركات</button>
+    </div>
+  </div>
+  <div class="grid3" id="svcGrid"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div><h2>تحتاج مساعدة قانونية عاجلة؟</h2><p>فريقنا جاهز للاستماع إليك وتوجيهك إلى الخطوة الصحيحة.</p></div>
+  <div class="phone"><span class="c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><div><small>اتصل بنا مباشرة</small><b>+966 50 000 0000</b></div></div>
+</div></section>
+
+<section class="why"><div class="wrap">
+  <div class="head rv-in" style="justify-content:center;text-align:center;flex-direction:column;align-items:center">
+    <div class="eyebrow">لماذا تختارنا</div><h2 class="h2">شريك قانوني يقف معك حتى النهاية</h2>
+  </div>
+  <div class="grid">
+    <div class="col" id="whyA"></div>
+    <div class="mid rv-in"><img src="img/pen.jpg" alt="قلم حبر فوق ورقة مكتوبة"></div>
+    <div class="col" id="whyB"></div>
+  </div>
+</div></section>
+
+
+
+
+<section class="process"><div class="wrap">
+  <div class="head rv-in"><div><div class="eyebrow">آلية العمل</div><h2 class="h2">أربع خطوات واضحة من أول تواصل</h2></div></div>
+  <div class="steps">
+    <div class="step rv-in"><h3>الاستماع والتقييم</h3><p>نستمع لتفاصيل موقفك ونراجع المستندات لتحديد الوضع القانوني بدقة.</p></div>
+    <div class="step rv-in"><h3>بناء الاستراتيجية</h3><p>نضع خطة عمل مكتوبة بالخيارات المتاحة والتكلفة والمدة المتوقعة.</p></div>
+    <div class="step rv-in"><h3>التنفيذ والتمثيل</h3><p>نتولى المراسلات والمرافعات والتفاوض ونمثلك أمام الجهات المختصة.</p></div>
+    <div class="step rv-in"><h3>المتابعة المستمرة</h3><p>تقارير دورية بكل مستجد حتى إغلاق الملف وتنفيذ الحكم أو الاتفاق.</p></div>
+  </div>
+</div></section>
+
+<section class="rev" id="reviews"><div class="wrap">
+  <div class="rv-in">
+    <div class="eyebrow">آراء العملاء</div>
+    <h2 class="h2">ثقة عملائنا هي رصيدنا الحقيقي</h2>
+    <p class="lead">نماذج لآراء العملاء تُستبدل بالتقييمات الحقيقية للمكتب.</p>
+    <div class="rv-ctl">
+      <button class="arr" id="rprev" aria-label="الرأي السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg></button>
+      <button class="arr" id="rnext" aria-label="الرأي التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 6-6 6 6 6"/></svg></button>
+    </div>
+  </div>
+  <div class="rv-track rv-in" id="rvTrack"></div>
+</div></section>
+
+<section class="fc" id="contact"><div class="wrap">
+  <div class="rv-in">
+    <div class="eyebrow">الأسئلة الشائعة</div>
+    <h2 class="h2" style="margin-bottom:20px">إجابات قبل أن تسأل</h2>
+    <div id="faq"></div>
+  </div>
+  <form id="form" class="rv-in" novalidate>
+    <h3>احجز استشارتك</h3>
+    <p class="s">املأ البيانات وسنتواصل معك لتأكيد الموعد.</p>
+    <label>الاسم الكامل<input id="f-name" required autocomplete="name"></label>
+    <label>رقم الجوال<input id="f-phone" type="tel" required autocomplete="tel" dir="ltr"></label>
+    <label>نوع العميل<select id="f-type"><option>فرد</option><option>شركة</option></select></label>
+    <label>نوع الخدمة<select id="f-svc"></select></label>
+    <label class="full">نبذة عن الموضوع<textarea id="f-msg"></textarea></label>
+    <div class="ok" id="ok" role="status"></div>
+    <button class="btn btn-gold" type="submit">إرسال الطلب</button>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="g">
+    <div>
+      <a class="logo" href="#home" style="margin-bottom:18px"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 3v18M7 21h10M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/></svg></span><span><b style="color:#fff">أحمد إبراهيم السيد</b><small>محامٍ ومستشار قانوني</small></span></a>
+      <p>خدمات محاماة واستشارات قانونية متكاملة للأفراد والشركات، بالتزام كامل بالسرية والمهنية.</p>
+    </div>
+    <div><h4>روابط سريعة</h4><ul><li><a href="#about">من نحن</a></li><li><a href="#services">الخدمات</a></li><li></li><li><a href="#reviews">آراء العملاء</a></li><li><a href="#contact">احجز استشارة</a></li></ul></div>
+    <div><h4>خدماتنا</h4><ul id="fsvc"></ul></div>
+    <div><h4>معلومات التواصل</h4><ul class="ci">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span dir="ltr">+966 50 000 0000</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>info@ahmed-alsayed-law.com</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>عنوان المكتب يُضاف هنا</li>
+    </ul></div>
+  </div>
+  <div class="copy"><span>© 2026 مكتب المحامي أحمد إبراهيم السيد. جميع الحقوق محفوظة.</span><span>بيانات التواصل في الصفحة تجريبية.</span></div>
+</div></footer>
+
+<script>
+{
+const I={
+ family:'<path d="M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM17 11a2.5 2.5 0 1 0 0-5M3 20a6 6 0 0 1 12 0M15 14a5 5 0 0 1 6 6"/>',
+ shield:'<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>',
+ gavel:'<path d="m14 4 6 6M11 7l6 6M12.5 5.5l-4 4 6 6 4-4M10 12l-7 7"/><path d="M13 21h8"/>',
+ home:'<path d="M3 11 12 4l9 7M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
+ doc:'<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/>',
+ brief:'<path d="M3 8h18v12H3z"/><path d="M8 8V5h8v3M3 13h18"/>',
+ build:'<path d="M4 21V5l8-2v18M12 8l8 2v11M8 8v.01M8 12v.01M8 16v.01M16 13v.01M16 17v.01"/>',
+ hand:'<path d="m11 17 2 2a1.5 1.5 0 0 0 2-2M14 14l2.5 2.5a1.5 1.5 0 0 0 2-2L15 11l-3 3-2-2 4-4 3 1 4 4M3 12l4-4 3 1"/>',
+ coin:'<circle cx="12" cy="12" r="8"/><path d="M14.5 9.5c-.5-1-1.5-1.5-2.5-1.5-1.5 0-2.5.8-2.5 2s1 1.6 2.5 2 2.5.8 2.5 2-1 2-2.5 2c-1 0-2-.5-2.5-1.5M12 6.5v11"/>',
+ bulb:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
+ scale:'<path d="M12 3v18M7 21h10M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/>',
+ lock:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
+ chat:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',
+ clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+ star:'<path d="m12 3 2.7 5.6 6.1.8-4.4 4.3 1 6.1L12 17l-5.4 2.8 1-6.1-4.4-4.3 6.1-.8z"/>'
+};
+const ic=(k,f='none')=>`<svg viewBox="0 0 24 24" fill="${f}" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
+
+/* hero slideshow */
+const S=[
+ {img:'s1',eb:'العدالة تبدأ من هنا',h:'قضيتك تستحق <em>أفضل دفاع</em>',t:'المحامي أحمد إبراهيم السيد — خبرة في التقاضي والاستشارات القانونية للأفراد والشركات، بخطة واضحة ومتابعة حتى النهاية.'},
+ {img:'s2',eb:'تمثيل قضائي محترف',h:'حضور قوي <em>أمام المحاكم</em>',t:'نُعدّ المذكرات ونترافع في القضايا المدنية والتجارية والعمالية والأسرية بدقة واحترافية.'},
+ {img:'s3',eb:'حقوقك أولاً',h:'نحمي حقوقك <em>بالقانون</em>',t:'نقف إلى جانبك في كل مرحلة، من الاستشارة الأولى حتى صدور الحكم وتنفيذه.'},
+ {img:'s4',eb:'للشركات ورواد الأعمال',h:'شريك قانوني <em>لأعمالك</em>',t:'تأسيس الشركات وصياغة العقود والحوكمة وتحصيل المستحقات وتسوية النزاعات التجارية.'},
+ {img:'s5',eb:'ثقة تُبنى على النتائج',h:'استشارة اليوم <em>تحميك غداً</em>',t:'احجز استشارتك الأولى، ودعنا نحدد معك المسار القانوني الأنسب لموقفك.'}
+];
+const sl=document.getElementById('slides'),dots=document.getElementById('dots'),hc=document.getElementById('hcopy'),hn=document.getElementById('hn');
+sl.innerHTML=S.map(s=>`<div class="slide" style="background-image:url(img/${s.img}.jpg)"></div>`).join('');
+dots.innerHTML=S.map((s,i)=>`<button aria-label="الشريحة ${i+1}"><span><i></i></span></button>`).join('');
+const sEls=[...sl.children],dEls=[...dots.children];
+let cur=-1,timer;
+function go(n){
+ n=(n+S.length)%S.length;if(n===cur)return;
+ sEls.forEach((e,i)=>{e.classList.toggle('on',i===n);if(i===n){e.style.animation='none';e.offsetWidth;e.style.animation=''}});
+ dEls.forEach((e,i)=>{e.classList.remove('on');if(i===n){e.offsetWidth;e.classList.add('on')}});
+ const s=S[n];
+ hc.innerHTML=`<div class="eyebrow">${s.eb}</div><h1>${s.h}</h1><p class="txt">${s.t}</p><div class="cta"><a class="btn btn-gold" href="#contact">احجز استشارة ${ic('brief').replace('<svg','<svg style="transform:none"')}</a><a class="btn btn-line" href="#services">خدماتنا</a></div>`;
+ hn.textContent=String(n+1).padStart(2,'0');cur=n;
+ clearTimeout(timer);timer=setTimeout(()=>go(cur+1),7000);
+}
+dEls.forEach((d,i)=>d.onclick=()=>go(i));
+document.getElementById('hnext').onclick=()=>go(cur+1);
+document.getElementById('hprev').onclick=()=>go(cur-1);
+go(0);
+
+/* ticker */
+const T=['استشارة أولى','محامٍ مرخّص','سرية تامة','دعم للشركات','متابعة مستمرة','حلول ودية وقضائية','قضايا الأفراد','صياغة العقود'];
+const tk=T.map(t=>`<span>${t}${ic('star','currentColor')}</span>`).join('');
+document.getElementById('ticker').innerHTML=tk+tk;
+
+/* services */
+const SV={
+ ind:[
+  ['family','قضايا الأحوال الشخصية','الطلاق والحضانة والنفقة والزيارة والمواريث بحلول تحفظ مصلحة الأسرة.'],
+  ['shield','القضايا الجنائية','الدفاع في مراحل التحقيق والمحاكمة وحماية حقوق المتهم والمجني عليه.'],
+  ['brief','القضايا العمالية','المطالبة بالمستحقات ومكافأة نهاية الخدمة والفصل التعسفي.'],
+  ['home','العقارات والإيجارات','نزاعات الملكية والإيجار والإخلاء وتوثيق عقود البيع والشراء.'],
+  ['gavel','القضايا المدنية','المطالبات المالية والتعويضات عن الأضرار وتنفيذ الأحكام.'],
+  ['doc','الوصايا والتركات','حصر الورثة وقسمة التركات وصياغة الوصايا وإدارة الأوقاف.']
+ ],
+ co:[
+  ['build','تأسيس الشركات','اختيار الكيان المناسب وإعداد عقود التأسيس والأنظمة الأساسية والتراخيص.'],
+  ['doc','صياغة ومراجعة العقود','عقود التوريد والشراكة والامتياز التجاري والعمل بصياغة تحمي مصالحك.'],
+  ['scale','النزاعات التجارية','التقاضي والتحكيم التجاري وتسوية الخلافات بين الشركاء والموردين.'],
+  ['coin','تحصيل الديون','تحصيل المستحقات ودياً وقضائياً ومتابعة التنفيذ حتى الاستيفاء.'],
+  ['bulb','الملكية الفكرية','تسجيل العلامات التجارية وحماية حقوق المؤلف وبراءات الاختراع.'],
+  ['hand','الاستشارات الدائمة','عقد سنوي يمنح شركتك مستشاراً قانونياً متاحاً عند كل قرار.']
+ ]
+};
+const grid=document.getElementById('svcGrid');
+function svc(k){grid.innerHTML=SV[k].map((s,i)=>`<article class="s-card"><span class="no">${String(i+1).padStart(2,'0')}</span><div class="ic">${ic(s[0])}</div><h3>${s[1]}</h3><p>${s[2]}</p><a class="more" href="#contact">اطلب الخدمة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a></article>`).join('');
+ [...grid.children].forEach((c,i)=>c.animate?.([{opacity:0,transform:'translateY(20px)'},{opacity:1,transform:'none'}],{duration:500,delay:i*70,fill:'backwards'}))}
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.setAttribute('aria-selected',x===b));svc(b.dataset.tab)});
+svc('ind');
+document.getElementById('fsvc').innerHTML=[SV.ind[0],SV.ind[1],SV.co[0],SV.co[1],SV.co[2]].map(s=>`<li><a href="#services">${s[1]}</a></li>`).join('');
+const fs=document.getElementById('f-svc');
+function opts(){fs.innerHTML=SV[document.getElementById('f-type').value==='شركة'?'co':'ind'].map(s=>`<option>${s[1]}</option>`).join('')+'<option>أخرى</option>'}
+document.getElementById('f-type').addEventListener('change',opts);opts();
+
+/* why */
+const W=[['shield','خبرة قضائية متراكمة','سنوات من العمل أمام المحاكم ولجان الفصل في المنازعات.'],['lock','سرية مطلقة','بياناتك ومستنداتك محفوظة وفق أعلى معايير السرية المهنية.'],['chat','تواصل شفاف','تعرف أين وصلت قضيتك دائماً، دون مصطلحات معقدة.'],['clock','استجابة سريعة','رد على استفساراتك خلال يوم عمل، ومتابعة عاجلة للطوارئ.']];
+const wf=w=>`<div class="f rv-in"><span class="ic">${ic(w[0])}</span><div><h3>${w[1]}</h3><p>${w[2]}</p></div></div>`;
+document.getElementById('whyA').innerHTML=W.slice(0,2).map(wf).join('');
+document.getElementById('whyB').innerHTML=W.slice(2).map(wf).join('');
+
+
+/* reviews */
+const R=[['خالد م.','صاحب منشأة تجارية','تعامل احترافي من أول اتصال، وشرح واضح لكل خطوة. استعدنا مستحقاتنا المتأخرة خلال مدة أقصر مما توقعنا.'],['سارة ع.','عميلة — أحوال شخصية','شعرت بالاطمئنان طوال القضية؛ كان المكتب متاحاً دائماً للرد على أسئلتي بهدوء ووضوح.'],['فيصل ن.','مدير شركة ناشئة','راجع المكتب عقود الشراكة والتأسيس بدقة، ونبّهنا إلى بنود كانت ستكلفنا الكثير لاحقاً.']];
+const rt=document.getElementById('rvTrack');
+rt.innerHTML=R.map(r=>`<div class="rv"><div class="stars">${ic('star','currentColor').repeat(5)}</div><q>${r[2]}</q><div class="who"><span class="av">${r[0][0]}</span><div><b>${r[0]}</b><small>${r[1]}</small></div></div></div>`).join('');
+let ri=0;const rgo=n=>{ri=(n+R.length)%R.length;rt.children[ri].scrollIntoView({behavior:'smooth',block:'nearest',inline:'start'})};
+document.getElementById('rnext').onclick=()=>rgo(ri+1);
+document.getElementById('rprev').onclick=()=>rgo(ri-1);
+rt.addEventListener('scroll',()=>{ri=Math.round(Math.abs(rt.scrollLeft)/rt.clientWidth)},{passive:true});
+
+/* faq */
+const F=[['هل الاستشارة الأولى ملزمة؟','لا، الاستشارة الأولى جلسة تعريفية لفهم موقفك، ولك حرية القرار بعدها.'],['كيف تُحدد أتعاب المحاماة؟','تُحدد حسب نوع القضية وحجم العمل، ونوضحها مكتوبة قبل البدء دون رسوم مخفية.'],['هل يمكن الاستشارة عن بُعد؟','نعم، نقدم الاستشارات عبر مكالمة فيديو أو هاتفية بنفس مستوى الخدمة الحضورية.'],['هل تقدمون خدمات للشركات بعقد سنوي؟','نعم، نوفر باقات استشارات دائمة تشمل مراجعة العقود والمتابعة القانونية الدورية.'],['ما المستندات التي أحضرها للاستشارة؟','أي عقود أو مراسلات أو أحكام أو أوراق رسمية مرتبطة بالموضوع، ونرشدك لما يلزم بعدها.']];
+document.getElementById('faq').innerHTML=F.map((f,i)=>`<details${i?'':' open'}><summary>${f[0]}<i>+</i></summary><p>${f[1]}</p></details>`).join('');
+
+/* form */
+const form=document.getElementById('form'),ok=document.getElementById('ok');
+form.addEventListener('submit',e=>{e.preventDefault();
+ const n=document.getElementById('f-name').value.trim(),p=document.getElementById('f-phone').value.trim();
+ ok.style.display='block';
+ if(!n||!p){ok.textContent='فضلاً أدخل الاسم ورقم الجوال.';return}
+ ok.textContent=`شكراً ${n}، هذا نموذج عرض: اربط النموذج بالبريد أو واتساب المكتب لاستقبال الطلبات فعلياً.`;
+});
+
+/* reveal + counters + bars */
+const fmt=n=>n.toLocaleString('en-US');
+function count(el){const t=+el.dataset.count,s=el.dataset.s||'',t0=performance.now();
+ const step=now=>{const k=Math.min(1,(now-t0)/1800),v=Math.round(t*(1-Math.pow(1-k,3)));el.textContent=fmt(v)+s;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;const el=en.target;el.classList.add('vis');
+ el.querySelectorAll?.('[data-count]').forEach(count);if(el.dataset.count)count(el);
+ el.querySelectorAll?.('[data-w]').forEach(b=>b.style.width=b.dataset.w+'%');io.unobserve(el)}),{threshold:.2});
+document.querySelectorAll('.rv-in').forEach(e=>io.observe(e));
+
+/* process steps: tap/click highlights one */
+const steps=[...document.querySelectorAll('.step')];
+steps.forEach(s=>{s.tabIndex=0;const on=()=>steps.forEach(x=>x.classList.toggle('on',x===s&&!x.classList.contains('on')));s.onclick=on;s.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();on()}}});
+
+/* mobile menu */
+const bg=document.getElementById('burger'),mn=document.getElementById('menu');
+bg.onclick=()=>{const o=mn.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
+mn.querySelectorAll('a').forEach(a=>a.onclick=()=>{mn.classList.remove('open');bg.setAttribute('aria-expanded',false)});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
