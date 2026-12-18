@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>المحامي أحمد إبراهيم السيد</title>
-<meta name="claude:search" content="موقع عربي لمكتب محاماة يقدم خدمات قانونية للأفراد والشركات، بواجهة سلايد شو متحركة في الخلفية. يعرض نبذة عن المحامي والخدمات وعدادات وأسباب الاختيار وآراء عملاء وأسئلة شائعة ونموذج حجز استشارة. تصميم أزرق داكن وذهبي بخطي Zain والمراعي، شبيه بقوالب مواقع المحاماة.">
+<meta name="claude:search" content="موقع عربي لمكتب محاماة يقدم خدمات قانونية للأفراد والشركات، بواجهة سلايد شو متحركة في الخلفية. يعرض نبذة عن المحامي والخدمات وعدادات وأسباب الاختيار وآراء عملاء وأسئلة شائعة ونموذج حجز استشارة وزر للعودة إلى الأعلى. تصميم أزرق داكن وذهبي بخطي Zain والمراعي، شبيه بقوالب مواقع المحاماة.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Zain:wght@400;700;800;900&display=swap" rel="stylesheet">
@@ -245,6 +245,17 @@ footer .copy{border-top:1px solid rgba(255,255,255,.08);margin-top:60px;padding:
 @media(max-width:900px){footer .g{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){footer .g{grid-template-columns:1fr}}
 
+/* back to top */
+#toTop{position:fixed;bottom:22px;inset-inline-end:22px;z-index:60;width:56px;height:56px;border-radius:50%;border:0;padding:0;background:var(--deep);color:var(--brass2);cursor:pointer;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .35s,transform .35s,visibility .35s,background .25s}
+#toTop.show{opacity:1;visibility:visible;transform:none}
+#toTop:hover{background:var(--brass);color:var(--deep);transform:translateY(-4px)}
+#toTop>svg{position:absolute;inset:0;width:56px;height:56px;transform:rotate(-90deg)}
+#toTop circle{fill:none;stroke-width:3}
+#toTop .bg{stroke:rgba(255,255,255,.12)}
+#toTop .pr{stroke:var(--brass);stroke-linecap:round;stroke-dasharray:157;stroke-dashoffset:157}
+#toTop:hover .pr{stroke:var(--deep)}
+#toTop i{width:22px;height:22px;display:block;position:relative}
+#toTop i svg{width:22px;height:22px}
 .rv-in{opacity:0;transform:translateY(30px);transition:opacity .9s,transform .9s}
 .rv-in.vis{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.slide.on{opacity:1}.rv-in{opacity:1;transform:none}}
@@ -414,6 +425,8 @@ footer .copy{border-top:1px solid rgba(255,255,255,.08);margin-top:60px;padding:
   <div class="copy"><span>© 2026 مكتب المحامي أحمد إبراهيم السيد. جميع الحقوق محفوظة.</span><span>بيانات التواصل في الصفحة تجريبية.</span></div>
 </div></footer>
 
+<button id="toTop" aria-label="العودة إلى أعلى الصفحة"><svg viewBox="0 0 56 56"><circle class="bg" cx="28" cy="28" r="25"/><circle class="pr" cx="28" cy="28" r="25"/></svg><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></i></button>
+
 <script>
 {
 const I={
@@ -537,6 +550,12 @@ document.querySelectorAll('.rv-in').forEach(e=>io.observe(e));
 /* process steps: tap/click highlights one */
 const steps=[...document.querySelectorAll('.step')];
 steps.forEach(s=>{s.tabIndex=0;const on=()=>steps.forEach(x=>x.classList.toggle('on',x===s&&!x.classList.contains('on')));s.onclick=on;s.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();on()}}});
+
+/* back to top */
+const tt=document.getElementById('toTop'),pr=tt.querySelector('.pr');
+const onS=()=>{const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;tt.classList.toggle('show',y>500);pr.style.strokeDashoffset=157-157*(h>0?y/h:0)};
+addEventListener('scroll',onS,{passive:true});onS();
+tt.onclick=()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
 
 /* mobile menu */
 const bg=document.getElementById('burger'),mn=document.getElementById('menu');
